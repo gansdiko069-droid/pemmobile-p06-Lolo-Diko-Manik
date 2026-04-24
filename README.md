@@ -17,13 +17,13 @@
 - [ ] Sort Produk (E4) — isi jika dikerjakan
 
 ## Screenshot
-### Tampilan Utama (List Produk)
+### Tampilan Utama Kontak
 ![Gambar 2](assets/foto.png)
 
 ### Tampilan Search — saat ada hasil
 ![Gambar 2](assets/foto2.png)
 
-### Tampilan Empty State — Kontak
+### Tampilan Utama (List Produk)
 ![Gambar 2](assets/foto3.png)
 
 ## Cara Menjalankan
