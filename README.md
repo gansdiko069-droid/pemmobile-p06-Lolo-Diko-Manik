@@ -18,13 +18,13 @@
 
 ## Screenshot
 ### Tampilan Utama (List Produk)
-![Gambar 2](assets/images/foto.png)
+![Gambar 2](assets/foto.png)
 
 ### Tampilan Search — saat ada hasil
-![Gambar 2](assets/images/foto2.png)
+![Gambar 2](assets/foto2.png)
 
 ### Tampilan Empty State — Kontak
-![Gambar 2](assets/images/foto3.png)
+![Gambar 2](assets/foto3.png)
 
 ## Cara Menjalankan
 1. Clone repo  : git clone [url-repo-kamu]
